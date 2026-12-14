@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE3F1"/><stop offset="1" stop-color="#F7FAFC"/></linearGradient></defs>
+<rect width="800" height="520" fill="url(#g)"/>
+<circle cx="660" cy="110" r="42" fill="#FFE29A" opacity=".9"/>
+<path d="M0 360 Q200 320 400 350 T800 335 V520 H0Z" fill="#000" opacity=".08"/>
+<rect y="400" width="800" height="120" fill="#B7C98B"/>
+<g stroke="#6b4f2a" stroke-width="6"><line x1="120" y1="360" x2="700" y2="360"/><line x1="120" y1="400" x2="700" y2="400"/><line x1="120" y1="335" x2="120" y2="425"/><line x1="178" y1="335" x2="178" y2="425"/><line x1="236" y1="335" x2="236" y2="425"/><line x1="294" y1="335" x2="294" y2="425"/><line x1="352" y1="335" x2="352" y2="425"/><line x1="410" y1="335" x2="410" y2="425"/><line x1="468" y1="335" x2="468" y2="425"/><line x1="526" y1="335" x2="526" y2="425"/><line x1="584" y1="335" x2="584" y2="425"/><line x1="642" y1="335" x2="642" y2="425"/><line x1="700" y1="335" x2="700" y2="425"/></g><rect x="330" y="285" width="140" height="50" fill="#fff" stroke="#6b4f2a" stroke-width="4"/><text x="400" y="318" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#1F3A4D" font-weight="700">FOR SALE</text><rect x="396" y="335" width="8" height="30" fill="#6b4f2a"/>
+<g fill="#1d5a3a"><circle cx="70" cy="360" r="46"/><rect x="64" y="380" width="12" height="40" fill="#5b3a1e"/></g>
+</svg>
